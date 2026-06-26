@@ -1,0 +1,11 @@
+﻿# Default run configuration for Bayesian Agent Evolution Single MVP
+horizon: 20
+mutation_count: 2
+top_k: 2
+generations: 2
+data_mode: mock
+start: "2018-01-01"
+end: "2025-12-31"
+lambda_complexity: 0.2
+gamma_data_cost: 0.1
+llm_model: gpt-4o-mini

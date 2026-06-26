@@ -1,0 +1,25 @@
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{varwidth}
+\begin{document}
+\begin{varwidth}{15.5cm}
+{\sffamily\bfseries\Large\color[RGB]{24,64,110} Hypothesis as a conditional distribution node}\\[0.9em]
+{\sffamily
+
+A node $H_v$ is determined by explanatory factors $X_v$ and a conditional distribution:
+\[
+H_v = \bigl(X_v,\; P_v(Y\mid X_v)\bigr).
+\]
+Special regression form used in the proof of concept:
+\[
+Y = f_{\theta}(X_v) + \varepsilon,\qquad
+\varepsilon \stackrel{\mathrm{i.i.d.}}{\sim} F_{\varepsilon}.
+\]
+The LLM proposal may change $X_v$, the function family $f_{\theta}$, and the noise assumption.
+
+}
+\end{varwidth}
+\end{document}

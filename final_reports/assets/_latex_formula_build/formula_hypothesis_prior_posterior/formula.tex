@@ -1,0 +1,26 @@
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{varwidth}
+\begin{document}
+\begin{varwidth}{15.5cm}
+{\sffamily\bfseries\Large\color[RGB]{24,64,110} Bayesian comparison over hypotheses}\\[0.9em]
+{\sffamily
+
+Let $H$ be a candidate hypothesis / model / node.
+\[
+\Pi(H) = \Pr(H \text{ is correct or useful before observing } D).
+\]
+After the agent collects data $D$:
+\[
+\Pi(H\mid D)=
+\frac{p(D\mid H)\,\Pi(H)}
+{\sum_{H'} p(D\mid H')\,\Pi(H')}.
+\]
+The posterior of a good parent hypothesis becomes prior pressure for its mutated descendants.
+
+}
+\end{varwidth}
+\end{document}

@@ -1,0 +1,28 @@
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{varwidth}
+\begin{document}
+\begin{varwidth}{15.5cm}
+{\sffamily\bfseries\Large\color[RGB]{24,64,110} BIC approximation to Bayesian model evidence}\\[0.9em]
+{\sffamily
+
+Full Bayesian evidence for node $v$:
+\[
+m_v(D)=\int p(D\mid v,\theta)\,\rho_v(d\theta).
+\]
+Bayesian Information Criterion:
+\[
+\mathrm{BIC}(v)=k_v\log n-2\log L_v(\hat{\theta}_v).
+\]
+Asymptotic evidence approximation and agent update:
+\[
+\log m_v(D)\approx -\frac{1}{2}\mathrm{BIC}(v)+C,\qquad
+\Pi(v\mid D)\propto \Pi(v)\exp\!\left[-\frac{1}{2}\mathrm{BIC}(v)\right].
+\]
+
+}
+\end{varwidth}
+\end{document}
